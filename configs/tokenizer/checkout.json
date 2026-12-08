@@ -1,0 +1,9 @@
+{
+  "name": "checkout",
+  "degeneration_noise": 0.95,
+  "degeneration_weight": 0.05,
+  "composition_weight": 0.02,
+  "composition_start_step": 2000,
+  "composition_ramp_steps": 10000,
+  "bridge_third_gap": [8, 12]
+}

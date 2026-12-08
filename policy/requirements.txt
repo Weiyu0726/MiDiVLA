@@ -1,0 +1,17 @@
+# Python 3.10, Linux. For NVIDIA acceleration install jax[cuda12]==0.6.2 too.
+tux @ git+https://github.com/lhao499/tux.git@61c11e193ae86fc06a4593b615ac5e0e500f759c
+jax==0.6.2
+flax==0.10.7
+optax==0.2.8
+chex==0.1.90
+orbax-checkpoint==0.11.39
+numpy==1.26.4
+scipy==1.12.0
+transformers==4.29.2
+sentencepiece==0.2.1
+einops==0.8.2
+albumentations==2.0.8
+opencv-python-headless==4.11.0.86
+ml-collections==1.1.0
+Pillow
+tqdm

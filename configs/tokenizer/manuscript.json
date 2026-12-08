@@ -1,0 +1,9 @@
+{
+  "name": "manuscript",
+  "degeneration_noise": 0.90,
+  "degeneration_weight": 0.05,
+  "composition_weight": 0.05,
+  "composition_start_step": 20000,
+  "composition_ramp_steps": 10000,
+  "bridge_third_gap": [8, 15]
+}
