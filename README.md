@@ -1,4 +1,10 @@
-<h1 align="center">MiDiVLA</h1>
+<h1 align="center" id="midivla">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/midivla-wordmark.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/midivla-logo-dark.webp">
+    <img src="assets/midivla-logo.webp" width="320" alt="MiDiVLA">
+  </picture>
+</h1>
 
 <p align="center">
   <strong>Pretraining Vision-Language-Action Models with<br>
