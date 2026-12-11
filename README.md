@@ -1,14 +1,26 @@
-# MiDiVLA
+<h1 align="center">MiDiVLA</h1>
 
-**Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**
+<p align="center">
+  <strong>Pretraining Vision-Language-Action Models with<br>
+  Multi-Scale Decoupled Latent Actions from Internet Videos</strong>
+</p>
 
-Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao, Huan Wang, Shuigen Wang, Qinglin Liu, Chenyang Wang, Shengping Zhang and Xiangyang Ji
+<p align="center">
+  Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao, Huan Wang,<br>
+  Shuigen Wang, Qinglin Liu, Chenyang Wang, Shengping Zhang and Xiangyang Ji
+</p>
 
-[Project page](https://weiyu0726.github.io/midivla/) · [Robot demos](https://weiyu0726.github.io/midivla/#demos) · [Citation](https://weiyu0726.github.io/midivla/#citation)
+<p align="center">
+  <a href="https://weiyu0726.github.io/midivla/"><strong>Project</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2612.16918"><strong>arXiv</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://huggingface.co/papers/2612.16918"><strong>Hugging Face Papers</strong></a>
+</p>
 
 ![MiDiVLA learns a coarse action representation from video transitions and uses it to pretrain robot policies.](assets/teaser.png)
 
-MiDiVLA turns a pair of video frames into nine coarse action tokens for VLA pretraining. Two perturbation studies showed that motion can span several scales and guided our choice of the first scale (S1) as the action bottleneck. [Findings](https://weiyu0726.github.io/midivla/#finding-one)
+MiDiVLA turns a pair of video frames into nine coarse action tokens for VLA pretraining. Two perturbation studies showed that motion can span several scales and guided our choice of the first scale (S1) as the action bottleneck.
 
 ## Installation
 
@@ -111,3 +123,17 @@ The paper trains on S1. To train on `S2`, `S1+S3` or `all`, change the last argu
 For robot fine-tuning, we use the dataset provided by LAPA ([Ye et al., ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/45d74e190008c7bff2845ffc8e3facd3-Abstract-Conference.html)).
 
 [SimplerEnv evaluation](evaluation/README.md) · [Acknowledgments and upstream license](THIRD_PARTY_NOTICES.md)
+
+## Citation
+
+```bibtex
+@article{midivla,
+  author  = {Weiyu Zhao and Haozhe Xie and Shuo Yang and Sizhe Zhao and
+             Huan Wang and Shuigen Wang and Qinglin Liu and Chenyang Wang and
+             Shengping Zhang and Xiangyang Ji},
+  title   = {MiDiVLA Pretraining Vision-Language-Action Models with
+             Multi-Scale Decoupled Latent Actions from Internet Videos},
+  journal = {arXiv 2612.16918},
+  year    = {2026}
+}
+```
